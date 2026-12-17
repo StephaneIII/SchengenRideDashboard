@@ -1,0 +1,33 @@
+@SchengenRideAPI_HostAddress = http://localhost:5206
+
+### Get global dashboard KPIs
+GET {{SchengenRideAPI_HostAddress}}/api/kpis/overview
+Accept: application/json
+
+### Get ratings counts
+GET {{SchengenRideAPI_HostAddress}}/api/ratings/ratingsamount
+Accept: application/json
+
+### Get country route counts
+GET {{SchengenRideAPI_HostAddress}}/api/route/mostUsedcountries
+Accept: application/json
+
+### Get country route counts between two timestamps (end is exclusive)
+GET {{SchengenRideAPI_HostAddress}}/api/route/mostUsedcountries?from=2026-09-01T00%3A00%3A00Z&until=2026-12-01T00%3A00%3A00Z
+Accept: application/json
+
+### List users
+GET {{SchengenRideAPI_HostAddress}}/api/users
+Accept: application/json
+
+### Get a user's most visited cities
+GET {{SchengenRideAPI_HostAddress}}/api/users/1/mostVisitedCities
+Accept: application/json
+
+### Get a user's activity and platform maxima
+GET {{SchengenRideAPI_HostAddress}}/api/users/1/activity
+Accept: application/json
+
+### Unknown user (404)
+GET {{SchengenRideAPI_HostAddress}}/api/users/2147483647/activity
+Accept: application/json
